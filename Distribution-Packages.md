@@ -1,4 +1,4 @@
-The preferred way to obtain the latest version is to build from source. If you want a stable version, you can download the [latest release](https://github.com/soveran/prep/releases).
+The preferred way to obtain the latest version is to build from source. If you want a stable version, you can download the [latest release](https://github.com/soveran/trim/releases).
 
 ## Official packages
 
