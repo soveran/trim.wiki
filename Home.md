@@ -1,4 +1,4 @@
-Welcome to the prep wiki!
+Welcome to the trim wiki!
 
 * [[Distribution Packages|Distribution-Packages]]
 * [[Developer Overview|Developer-Overview]]
